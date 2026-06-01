@@ -10,12 +10,12 @@ The project involves cleaning raw data sources, structuring data tracking inspir
 * To optimize the company's sales strategies by identifying growth opportunities across regions and customer segments (Individual vs. Institutional).
 * To monitor revenue and quantity-based performance of product groups (Electronics & Furniture) to better support supply chain and inventory management.
 
-## 🛠️ Technologies & Tools Used
+## Technologies & Tools Used
 * **Excel:** Used for storing raw data, performing initial data cleaning, and conducting quick exploratory analysis with Pivot Tables.
 * **SQL:** Used for data analysis, grouping (GROUP BY), and calculating revenue breakthroughs across regions and customer types.
 * **Power BI & DAX:** Used for data modeling, creating relational database schemas, and building interactive visualizations.
 
-## 📊 Key Metrics & Insights
+## Key Metrics & Insights
 The key performance indicators (KPIs) analyzed and dynamically tracked on the dashboard include:
 * **Total Sales Revenue:** 1.61M ₺
 * **Total Orders:** 30
